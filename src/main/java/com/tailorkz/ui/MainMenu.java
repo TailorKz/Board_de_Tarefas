@@ -45,7 +45,10 @@ public class MainMenu {
     private void createBoard() throws SQLException {
         var entity = new BoardEntity();
         System.out.println("Informe o nome do seu board");
-        entity.setName(scanner.nextLine());
+        String boardName = scanner.nextLine();
+        
+
+        entity.setName(boardName);
 
         System.out.println("Seu board terá colunas além das 3 padrões? Se sim informe quantas, senão digite '0'");
         int additionalColumns = 0;

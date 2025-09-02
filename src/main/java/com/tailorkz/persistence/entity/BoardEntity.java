@@ -30,7 +30,4 @@ public class BoardEntity {
                 .filter(filter)
                 .findFirst().orElseThrow();
     }
-
-    public void setName(String next) {
-    }
 }

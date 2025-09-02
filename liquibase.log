@@ -1,17 +1,17 @@
-set. 01, 2025 3:04:40 PM liquibase.database
+set. 02, 2025 8:52:35 AM liquibase.database
 INFO: Set default schema name to public
-set. 01, 2025 3:04:41 PM liquibase.changelog
+set. 02, 2025 8:52:36 AM liquibase.changelog
 INFO: Reading resource: db/changelog/migrations/db.changelog-202408191938.sql
-set. 01, 2025 3:04:41 PM liquibase.changelog
+set. 02, 2025 8:52:36 AM liquibase.changelog
 INFO: Reading resource: db/changelog/migrations/db.changelog-202408210954.sql
-set. 01, 2025 3:04:41 PM liquibase.changelog
+set. 02, 2025 8:52:36 AM liquibase.changelog
 INFO: Reading resource: db/changelog/migrations/db.changelog-202408211004.sql
-set. 01, 2025 3:04:41 PM liquibase.changelog
+set. 02, 2025 8:52:36 AM liquibase.changelog
 INFO: Reading resource: db/changelog/migrations/db.changelog-202408211005.sql
-set. 01, 2025 3:04:41 PM liquibase.changelog
+set. 02, 2025 8:52:36 AM liquibase.changelog
 INFO: Reading from public.databasechangelog
 Database is up to date, no changesets to execute
-set. 01, 2025 3:04:41 PM liquibase.changelog
+set. 02, 2025 8:52:36 AM liquibase.changelog
 INFO: Reading from public.databasechangelog
 
 UPDATE SUMMARY
@@ -21,21 +21,21 @@ Filtered out:                 0
 -------------------------------
 Total change sets:            4
 
-set. 01, 2025 3:04:41 PM liquibase.util
+set. 02, 2025 8:52:36 AM liquibase.util
 INFO: UPDATE SUMMARY
-set. 01, 2025 3:04:41 PM liquibase.util
+set. 02, 2025 8:52:36 AM liquibase.util
 INFO: Run:                          0
-set. 01, 2025 3:04:41 PM liquibase.util
+set. 02, 2025 8:52:36 AM liquibase.util
 INFO: Previously run:               4
-set. 01, 2025 3:04:41 PM liquibase.util
+set. 02, 2025 8:52:36 AM liquibase.util
 INFO: Filtered out:                 0
-set. 01, 2025 3:04:41 PM liquibase.util
+set. 02, 2025 8:52:36 AM liquibase.util
 INFO: -------------------------------
-set. 01, 2025 3:04:41 PM liquibase.util
+set. 02, 2025 8:52:36 AM liquibase.util
 INFO: Total change sets:            4
-set. 01, 2025 3:04:41 PM liquibase.util
+set. 02, 2025 8:52:36 AM liquibase.util
 INFO: Update summary generated
-set. 01, 2025 3:04:41 PM liquibase.lockservice
+set. 02, 2025 8:52:36 AM liquibase.lockservice
 INFO: Successfully released change log lock
-set. 01, 2025 3:04:41 PM liquibase.command
+set. 02, 2025 8:52:36 AM liquibase.command
 INFO: Command execution complete
